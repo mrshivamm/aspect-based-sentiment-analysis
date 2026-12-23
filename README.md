@@ -46,7 +46,7 @@ The selected model's neutral recall was 36.22%; only one of three illustrative p
 
 ## Reproduce the experiment
 
-1. Open `ABSA_SemEval2014_Explained.ipynb` in Google Colab.
+1. Open `ABSA_SemEval2014_.ipynb` in Google Colab.
 2. Select a GPU runtime (T4 is sufficient for the recorded experiment).
 3. Run the environment and data-loading cells first, using authorized data access. The notebook includes instructions for local files.
 4. Run the baseline, neural training, validation-selection, and held-out evaluation cells in order.
